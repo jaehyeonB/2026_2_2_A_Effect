@@ -1,0 +1,24 @@
+newmtl MetalMain
+Kd 0.20 0.31 0.28
+Ka 0.10 0.15 0.13
+Ks 0.04 0.04 0.04
+Ns 12.0
+
+newmtl MetalDark
+Kd 0.17 0.24 0.22
+Ka 0.08 0.11 0.10
+Ks 0.03 0.03 0.03
+Ns 10.0
+
+newmtl MetalAccent
+Kd 0.30 0.35 0.31
+Ka 0.11 0.12 0.11
+Ks 0.05 0.05 0.05
+Ns 14.0
+
+newmtl LampGlass
+Kd 0.95 0.93 0.86
+Ka 0.20 0.20 0.18
+Ks 0.10 0.10 0.10
+Ns 20.0
+d 0.95

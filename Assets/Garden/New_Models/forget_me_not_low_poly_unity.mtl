@@ -1,0 +1,63 @@
+# Material definitions
+newmtl Warm_ivory_ceramic_E0D6BF
+Ka 0.200 0.200 0.200
+Kd 0.8784 0.8392 0.7490
+Ks 0.000 0.000 0.000
+d 1.0
+illum 1
+
+newmtl Ceramic_highlights_F5EBD6
+Ka 0.200 0.200 0.200
+Kd 0.9608 0.9216 0.8392
+Ks 0.000 0.000 0.000
+d 1.0
+illum 1
+
+newmtl Dark_potting_soil_382413
+Ka 0.200 0.200 0.200
+Kd 0.2196 0.1412 0.0745
+Ks 0.000 0.000 0.000
+d 1.0
+illum 1
+
+newmtl Stems_2E611A
+Ka 0.200 0.200 0.200
+Kd 0.1804 0.3804 0.1020
+Ks 0.000 0.000 0.000
+d 1.0
+illum 1
+
+newmtl Leaf_highlights_408C29
+Ka 0.200 0.200 0.200
+Kd 0.2510 0.5490 0.1608
+Ks 0.000 0.000 0.000
+d 1.0
+illum 1
+
+newmtl Leaf_green_296E1F
+Ka 0.200 0.200 0.200
+Kd 0.1608 0.4314 0.1216
+Ks 0.000 0.000 0.000
+d 1.0
+illum 1
+
+newmtl Petal_highlights_85C2FF
+Ka 0.200 0.200 0.200
+Kd 0.5216 0.7608 1.0000
+Ks 0.000 0.000 0.000
+d 1.0
+illum 1
+
+newmtl Forget_me_not_blue_529EF2
+Ka 0.200 0.200 0.200
+Kd 0.3216 0.6196 0.9490
+Ks 0.000 0.000 0.000
+d 1.0
+illum 1
+
+newmtl Flower_centers_FFC72E
+Ka 0.200 0.200 0.200
+Kd 1.0000 0.7804 0.1804
+Ks 0.000 0.000 0.000
+d 1.0
+illum 1

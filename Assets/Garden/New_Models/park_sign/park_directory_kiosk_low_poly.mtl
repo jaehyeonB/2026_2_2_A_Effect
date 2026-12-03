@@ -1,0 +1,73 @@
+newmtl metal
+Ka 0.15 0.15 0.15
+Kd 0.18 0.19 0.21
+Ks 0.05 0.05 0.05
+Ns 12
+
+newmtl metal_dark
+Ka 0.15 0.15 0.15
+Kd 0.09 0.1 0.11
+Ks 0.05 0.05 0.05
+Ns 12
+
+newmtl metal_edge
+Ka 0.15 0.15 0.15
+Kd 0.3 0.31 0.33
+Ks 0.05 0.05 0.05
+Ns 12
+
+newmtl frame
+Ka 0.15 0.15 0.15
+Kd 0.22 0.24 0.25
+Ks 0.05 0.05 0.05
+Ns 12
+
+newmtl map_pale
+Ka 0.15 0.15 0.15
+Kd 0.82 0.86 0.79
+Ks 0.05 0.05 0.05
+Ns 12
+
+newmtl light
+Ka 0.15 0.15 0.15
+Kd 0.88 0.91 0.78
+Ks 0.05 0.05 0.05
+Ns 12
+
+newmtl path
+Ka 0.15 0.15 0.15
+Kd 0.94 0.92 0.82
+Ks 0.05 0.05 0.05
+Ns 12
+
+newmtl water
+Ka 0.15 0.15 0.15
+Kd 0.2 0.57 0.7
+Ks 0.05 0.05 0.05
+Ns 12
+
+newmtl tree
+Ka 0.15 0.15 0.15
+Kd 0.3 0.52 0.3
+Ks 0.05 0.05 0.05
+Ns 12
+
+newmtl flower
+Ka 0.15 0.15 0.15
+Kd 0.85 0.42 0.6
+Ks 0.05 0.05 0.05
+Ns 12
+
+newmtl bolt
+Ka 0.15 0.15 0.15
+Kd 0.55 0.58 0.57
+Ks 0.05 0.05 0.05
+Ns 12
+
+newmtl map_texture
+Ka 0.15 0.15 0.15
+Kd 1 1 1
+Ks 0.05 0.05 0.05
+Ns 12
+map_Kd park_directory_map.png
+
